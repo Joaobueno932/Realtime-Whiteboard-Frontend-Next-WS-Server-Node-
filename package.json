@@ -1,0 +1,26 @@
+{
+  "name": "realtime-whiteboard-ws",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:web\" \"npm:dev:ws\"",
+    "dev:web": "next dev -p 5174",
+    "dev:ws": "ts-node src/server.ts",
+    "build": "next build",
+    "start": "next start -p 5174"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "ws": "8.18.0",
+    "concurrently": "9.0.1"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "ts-node": "10.9.2",
+    "@types/node": "20.14.12",
+    "@types/ws": "8.5.10"
+  }
+}
